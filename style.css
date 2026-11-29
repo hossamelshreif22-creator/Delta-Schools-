@@ -1,0 +1,862 @@
+body {
+    text-align:center ;
+    font-weight:bold ;
+    background-color: #10172F;
+}
+.container {
+    width: 80%;
+    margin: auto;
+    background-color:#EEE7D9 ;
+}
+header {
+    padding: 100px;
+    color: #EEE7D9 ;
+    background-color: #D9B77E ;
+}
+section {
+    padding: 15px;
+}
+    h2 {
+    padding-bottom: 10px;
+    color: #10172F ;
+    border-bottom: 5px solid #10172F ;
+}
+
+footer {
+    padding: 5px 0;
+    color: #D9B77E;
+    background-color: #10172F ;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 20px;
+    background-color: #D9B77E ;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: #D9B77E ;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #EEE7D9 ;
+    transform: translateY(-3px);
+}
+/* Educational Programs */
+.features {
+    padding: 60px 20px;
+    background-color: #EEE7D9 ;
+}
+
+.features-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background: #EEE7D9 ;
+    width: 260px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #10172F ;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px #10172F ;
+}
+
+/* Activities */
+.activities {
+    padding: 60px 20px;
+    background: #10172F 
+}
+
+.activity-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.activity-card {
+    width: 220px;
+    padding: 30px;
+    background: #D9B77E ;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.activity-card:hover {
+    background: #D9B77E ;
+    transform: scale(1.05);
+}
+
+.activity-card span {
+    font-size: 45px;
+}
+
+/* Footer */
+footer {
+    padding: 40px 20px;
+    background: #10172F ;
+    color: #EEE7D9  ;
+    text-align: center;
+}
+
+.footer-links {
+    margin: 25px;
+}
+
+.footer-links a {
+    color: #EEE7D9 ;
+    text-decoration: none;
+    margin: 12px;
+}
+
+.footer-links a:hover {
+    color: #EEE7D9 ;
+}
+
+.copyright {
+    border-top: 1px solid #EEE7D9 ;
+    padding-top: 20px;
+    margin-top: 20px;
+    font-size: 23px;
+}
+
+/* Smooth Animations */
+.feature-card,
+.activity-card {
+    cursor: pointer;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .navbar {
+        gap: 15px;
+    }
+
+    .feature-card,
+    .activity-card {
+        width: 90%;
+    }
+}
+
+/* Scroll Reveal - CSS Only */
+
+.reveal {
+    animation: reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 80%;
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.feature-card {
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.feature-card:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 15px 30px #EEE7D9 ;
+}
+
+header h1 {
+    animation: title 1.2s ease-out;
+}
+
+@keyframes title {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+img {
+    transition: transform 0.5s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero {
+    min-height: 550px;
+    background:
+    linear-gradient(rgba(5,12,45,.72),
+    #10172F )
+    url("Delta school.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    color:#EEE7D9 ;
+    text-align: center;
+}
+
+/* ===== NAVIGATION ===== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    background: #10172F ;
+}
+
+.logo {
+    color: #D9B77E  ;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color:#EEE7D9  ;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color:#10172F ;
+}
+
+/* ===== HERO CONTENT ===== */
+
+.hero-content {
+    padding: 115px 20px 90px;
+}
+
+.welcome {
+    color: #EEE7D9 ;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+
+/* ===== MAIN HERO ===== */
+
+.hero {
+    min-height: 650px;
+
+    background-image: url("delta schools.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color:#D9B77E  ;
+    text-align: center;
+    position: relative;
+}
+
+/* ===== PROGRAMS ===== */
+
+.programs {
+    padding: 70px 5%;
+    background:#EEE7D9  ;
+    text-align: center;
+}
+
+.programs h2,
+.gallery h2 {
+    color:#10172F  ;
+    font-size: 32px;
+}
+
+.section-description {
+    color: #EEE7D9 ;
+    margin-bottom: 35px;
+}
+
+.program-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.program-card {
+    background: #EEE7D9 ;
+    padding: 35px 25px;
+    width: 240px;
+    border-radius: 12px;
+    border-bottom: 4px solid #EEE7D9 ;
+    box-shadow: 0 5px 20px #10172F ;
+    transition: .4s;
+}
+
+.program-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 12px 30px#10172F ;
+}
+
+.program-card h3 {
+    color: #D9B77E ;
+    margin: 15px 0;
+}
+
+.program-card p {
+    color:#EEE7D9  ;
+    line-height: 1.7;
+}
+
+.program-icon {
+    font-size: 45px;
+}
+
+/* ===== GALLERY ===== */
+
+.gallery {
+    padding: 70px 7%;
+    background: #EEE7D9 ;
+    text-align: center;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: .4s;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 10px 25px #10172F ;
+}
+
+/* ===== SCROLL ANIMATION ===== */
+
+.reveal {
+    animation: appear linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 80%;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(45px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== MOBILE ===== */
+
+@media(max-width:700px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* ===== CONTACT SECTION ===== */
+
+.contact-section {
+    padding: 75px 7%;
+    background:#10172F  ;
+    text-align: center;
+}
+
+.contact-section > h2 {
+    color: #10172F ;
+    font-size: 34px;
+}
+
+.contact-subtitle {
+    color: #EEE7D9 ;
+    margin-bottom: 40px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    background: #EEE7D9 ;
+    padding: 35px 20px;
+    border-radius: 12px;
+    border-bottom: 4px solid #D9B77E ;
+    box-shadow: 0 5px 20px #10172F ;
+    transition: .4s;
+}
+
+.contact-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px #10172F;
+}
+
+.contact-icon {
+    font-size: 40px;
+    color:#EEE7D9  ;
+}
+
+.contact-card h3 {
+    color: #D9B77E ;
+    margin: 15px 0;
+}
+
+.contact-card p {
+    color:#D9B77E   ;
+    margin-bottom: 25px;
+}
+
+.contact-card a {
+    display: inline-block;
+    background: #EEE7D9   ;
+    color: #10172F  ;
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 6px;
+    transition: .3s;
+}
+
+.contact-card a:hover {
+    background: #D9B77E  ;
+}
+
+/* ===== LOCATION CARD ===== */
+
+.location-card {
+    margin-top: 45px;
+    background: #EEE7D9  ;
+    color: #D9B77E ;
+    padding: 40px;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+}
+
+.location-text h2 {
+    color: #D9B77E 
+}
+
+.location-text h3 {
+    margin-top: 20px;
+}
+
+.location-text p {
+    color: #D9B77E ;
+    line-height: 1.8;
+}
+
+.location-icon {
+    font-size: 95px;
+}
+
+.map-button {
+    display: inline-block;
+    margin-top: 15px;
+    background: #D9B77E ;
+    color: #10172F  ;
+    padding: 13px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.map-button:hover {
+    background: #EEE7D9 ;
+    transform: translateY(-4px);
+}
+
+/* ===== MOBILE DESIGN ===== */
+
+@media(max-width:700px) {
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .location-card {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 15px;
+        padding: 30px 20px;
+    }
+
+    .location-icon {
+        font-size: 60px;
+    }
+
+}
+
+.nav-phone {
+    background: #EEE7D9  ;
+    color:  #10172F ;
+    padding: 11px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.nav-phone:hover {
+    background: #D9B77E;
+    transform: scale(1.05);
+}
+
+@media(max-width:700px) {
+    .nav-phone {
+        font-size: 13px;
+    }
+}
+
+/* DELTA SCHOOL LOGO */
+
+.delta-logo {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 25px;
+    transition: transform 0.4s ease;
+}
+
+.delta-logo:hover {
+    transform: scale(1.08);
+}
+
+/* Mobile Logo */
+
+@media(max-width: 600px) {
+    .delta-logo {
+        width: 100px;
+        height: 100px;
+        margin-bottom: 20px;
+    }
+}
+
+/* ===== SOCIAL MEDIA LINKS ===== */
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 18px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #ffffff ;
+    transition: .3s;
+}
+
+.social-btn span {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.google {
+    background: #deae00;
+}
+
+.youtube {
+    background: #b30000;
+}
+
+.facebook {
+    background: #0b3a77;
+}
+
+.social-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 15px ;
+    filter: brightness(1.1);
+}
+
+@media(max-width:600px) {
+    .social-links {
+        justify-content: center;
+    }
+
+    .social-btn {
+        padding: 10px 13px;
+        font-size: 13px;
+    }
+}
+
+/* ===== SCHOOL BRAND ===== */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    transition: .4s;
+}
+
+.brand img:hover {
+    transform: scale(1.1);
+}
+
+.brand span {
+    color:#EEE7D9  ;
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 4%;
+    background:#10172F  ;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #EEE7D9 ;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: #D9B77E ;
+}
+
+/* ===== BELOW TEXT ===== */
+
+.below-text {
+    color: #f2d79e;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    margin-top: 25px;
+    animation: belowMove 2s infinite ease-in-out;
+}
+
+@keyframes belowMove {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(8px);
+    }
+}
+
+/* ===== DELTA NEW COLOR THEME ===== */
+
+:root {
+    --navy:#10172F  ;
+    --gold: #D9B77E ;
+    --beige: #EEE7D9 ;
+    --sand: #D9B77E ;
+    --dark-text: #10172F;
+}
+
+/* Main sections */
+
+.about-section,
+.vision-section {
+    background: var(--beige);
+}
+
+/* Programs */
+
+.programs {
+    background: #D9B77E ;
+}
+
+.program-card {
+    background: #EEE7D9 ;
+    border-bottom: 4px solid var(--gold);
+}
+
+.program-card h3 {
+    color: var(--navy);
+}
+
+/* Activities */
+
+.activities {
+    background: #10172F ;
+}
+
+.activity-card {
+    background: #EEE7D9 ;
+}
+
+/* Gallery */
+
+.gallery {
+    background: #D9B77E ;
+}
+
+/* Contact */
+
+.contact-section {
+    background: #D9B77E;
+}
+
+.contact-card {
+    background: #10172F ;
+}
+
+.location-card {
+    background: var(--navy);
+}
+
+/* Footer */
+
+footer {
+    background: var(--navy);
+    color: var(--beige);
+}
+
+/* Section headings */
+
+section h2 {
+    color: #D9B77E ;
+}
+
+/* Text colors */
+
+.about-text p,
+.vision-section p,
+.program-card p,
+.activity-card p {
+    color: #10172F ;
+}
+:root {
+    --navy: #10172f;
+    --dark-navy: #10172f;
+    --gold: #d9b77e;
+    --cream: #eee7d9;
+    --white: #10172F ;
+}
+img[src="delta schools inside.jpg"] {
+    width: 600px;
+    height: auto;
+}
+img[src="delta schools inside.jpg"] {
+    width: 600px;
+    height: auto;
+}
+.program-card img {
+    width: 180px;
+    height: 130px;
+    object-fit: cover;
+    display: block;
+    margin: 15px auto;
+}
+/* ===== DELTA SCHOOL VIDEO ===== */
+
+.school-video {
+    width: 95%;
+    max-width: 1100px;
+    margin: 35px auto;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #10172F;
+}
+
+.school-video video {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    display: block;
+    object-fit: contain;
+}
+footer a {
+    color: #D9B77E;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #EEE7D9;
+}
